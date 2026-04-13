@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body class="bg-slate-900 text-3xl grid place-content-center-safe h-screen">
+    <h1 class=" text-white m-3.5 ">Test</h1>
+    <div class="">
+        <div class="rounded-2xl shadow-lg flex items-center space-x-4 p-6 max-w-sm mx-auto bg-white">
+             <div>
+                <img class="size-12 shrink-0" src="https://upload.wikimedia.org/wikipedia/commons/7/76/Physics_wallah_logo.jpg" alt="">
+            </div>
+            <div>
+                <div class="text-2xl font-medium">
+                    Tailwind CSS
+                    <p class="text-xl text-slate-500">By hitesh choudhary</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--Hover effect-->
+    <button class="text-base bg-sky-500 mt-4 p-3 rounded-2xl text-white hover:bg-amber-50 hover:text-black" >Buy Now</button>
+
+    <!--Screen responsive design(like mobile(small), laptop(large))-->
+    <!--when screen is small the diffault color is white and text size xl
+        But when the breakdown hit small, the text color is red and size 2xl for small screen and bigger than small screens
+        Again when breakdown hit medium screen, the text color is green and size 3xl for medium and bigger than medium screens-->
+    <!--check this by resizing laptop screen-->
+    <p class="text-white text-xl sm:text-red-500 sm:text-2xl md:text-green-500 md:text-3xl">Lorem ipsum dolor </p>
+
+    <div class="mt-4">
+        <div class="max-w-sm mx-auto rounded-xl overflow-hidden md:max-w-2xl bg-white">
+            <div class="md:flex">
+                <div class="md:w-1/2">
+                    <img class="w-full h-48 md:h-full md:w-48" src="https://img.freepik.com/free-photo/lavender-field-sunset-near-valensole_268835-3910.jpg?semt=ais_incoming&w=740&q=80">
+                </div>
+                <div class="p-8">
+                    <div class="uppercase text-sm text-indigo-500 font-semibold tracking-wide">
+                        An Awesom card
+                    </div>
+                    <a class="mt-1 text-lg block hover:text-blue-500 font-medium text-black" href="#">Tailwind CSS is amazing once you understand the
+                        <span class="bg-yellow-400 p-px px-2">power</span>  of it</a>
+                    <p class="text-sm mt-2 text-slate-500">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa, dicta non eaque, est distinctio dolor totam debitis incidunt temporibus laborum</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
